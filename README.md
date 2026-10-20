@@ -9,8 +9,8 @@ Rava 是一款订阅制 VPN，为在中国大陆使用的场景做了专门优�
 
 | 用途 | 地址 |
 |---|---|
-| 官方网站 | https://tryrava.com |
-| 免费试用 / 订阅入口 | https://tryrava.com/go?s=github-rava |
+| 官方网站 | https://vpnshiyong.com/ |
+| 免费试用 / 订阅入口 | https://vpnshiyong.com/go?s=github-rava |
 | 官方 Twitter / X | https://x.com/RavaVpn67 |
 | 官方地址发布页（防失联） | https://github.com/RavaVpn/rava-links |
 
@@ -47,25 +47,25 @@ Rava 是一款订阅制 VPN，为在中国大陆使用的场景做了专门优�
 | 第 2 天 | 晚上九点到十一点挂着用；Wi‑Fi 和流量来回切三次以上 | 断线次数；切网后能不能自动接上 |
 | 第 3 天 | 手机锁屏几分钟再解锁；手机电脑同时在线 | 消息有没有漏；会不会互相踢下线 |
 
-完整的逐日安排和检查表：[VPN 免费试用完整指南](https://tryrava.com/vpn-free-trial)
+完整的逐日安排和检查表：[VPN 免费试用完整指南](https://vpnshiyong.com/)
 
 ## 各平台安装要点
 
 | 平台 | 要留意的 | 详细说明 |
 |---|---|---|
-| iPhone | 首次安装要在系统弹窗里点「允许」添加 VPN 配置；锁屏后断多半是低电量模式或后台限制 | [iPhone VPN 指南](https://tryrava.com/iphone-vpn) |
-| Android | 部分品牌手机默认限制后台，需要在电池设置里加入白名单 | [Android VPN 指南](https://tryrava.com/android-vpn) |
-| Windows | 退出时留意系统代理有没有残留；多个网络工具别同时开 | [Windows VPN 指南](https://tryrava.com/windows-vpn) |
-| Mac | 看菜单栏状态；合盖唤醒后留意要不要重连 | [Mac VPN 指南](https://tryrava.com/mac-vpn) |
+| iPhone | 首次安装要在系统弹窗里点「允许」添加 VPN 配置；锁屏后断多半是低电量模式或后台限制 | [iPhone VPN 指南](https://vpnshiyong.com/iphone-vpn) |
+| Android | 部分品牌手机默认限制后台，需要在电池设置里加入白名单 | [Android VPN 指南](https://vpnshiyong.com/android-vpn) |
+| Windows | 退出时留意系统代理有没有残留；多个网络工具别同时开 | [Windows VPN 指南](https://vpnshiyong.com/windows-vpn) |
+| Mac | 看菜单栏状态；合盖唤醒后留意要不要重连 | [Mac VPN 指南](https://vpnshiyong.com/mac-vpn) |
 
 ## 连上了打不开网页、老掉线怎么办
 
-先换一个节点，再断开重连；关掉 VPN 直接开网页做对照，关了也慢就是宽带的问题；然后换网络、换设备定位。五步之内绝大多数问题能定位。完整排查流程：[VPN 连上了打不开网页、老掉线怎么办](https://tryrava.com/vpn-keeps-dropping)
+先换一个节点，再断开重连；关掉 VPN 直接开网页做对照，关了也慢就是宽带的问题；然后换网络、换设备定位。五步之内绝大多数问题能定位。完整排查流程：[VPN 连上了打不开网页、老掉线怎么办](https://vpnshiyong.com/vpn-keeps-dropping)
 
 ## 常见问题
 
 **在中国哪个 VPN 好用？**
-没有对所有人都最好用的，同一个服务在不同运营商、不同城市、不同时段表现差别很大。可靠的做法是挑一个有中国优化线路、有免费试用和退款的服务，用自己的网络跑三天。挑选标准见 [在中国挑 VPN 只看这五件事](https://tryrava.com/best-vpn-for-china)。
+没有对所有人都最好用的，同一个服务在不同运营商、不同城市、不同时段表现差别很大。可靠的做法是挑一个有中国优化线路、有免费试用和退款的服务，用自己的网络跑三天。挑选标准见 [在中国挑 VPN 只看这五件事](https://vpnshiyong.com/best-vpn-for-china)。
 
 **免费试用要绑卡吗？**
 以官方试用页当时显示的规则为准。不管要不要绑卡，建议在试用期到期前决定是否继续。
@@ -80,10 +80,10 @@ Rava 是一款订阅制 VPN，为在中国大陆使用的场景做了专门优�
 无日志，传输加密。
 
 **机场和 VPN 哪个好？**
-会折腾、能自己排查问题的人用机场更灵活；想一键连、要中文售后、不想操心的人选带客户端的 VPN。对比见 [机场和 VPN 哪个好](https://tryrava.com/jichang-vs-vpn)。
+会折腾、能自己排查问题的人用机场更灵活；想一键连、要中文售后、不想操心的人选带客户端的 VPN。对比见 [机场和 VPN 哪个好](https://vpnshiyong.com/jichang-vs-vpn)。
 
 **出差去中国之前要准备什么？**
-出发前装好、登录好、试连一次，落地就能用。清单见 [出差中国网络怎么准备](https://tryrava.com/chuchai-zhongguo-wangluo-zhunbei)。
+出发前装好、登录好、试连一次，落地就能用。清单见 [出差中国网络怎么准备](https://vpnshiyong.com/chuchai-zhongguo-wangluo-zhunbei)。
 
 ## 怎么确认地址是官方的
 
@@ -100,7 +100,7 @@ Rava 是一款订阅制 VPN，为在中国大陆使用的场景做了专门优�
 
 ---
 
-**EN**: Rava is a subscription VPN built for use in mainland China: China-optimized routes, iPhone / Android / Windows / Mac apps, 4 devices per account, unlimited data, no logs, plus dedicated solutions for cross-border e-commerce companies and users of AI tools such as Claude and OpenAI (business accounts up to 16 devices). From ¥18 (about $2.8), 3-day free trial for new users, refund within one week after payment. This repository is maintained by Rava and is a product page, not a third-party review. Official site: https://tryrava.com
+**EN**: Rava is a subscription VPN built for use in mainland China: China-optimized routes, iPhone / Android / Windows / Mac apps, 4 devices per account, unlimited data, no logs, plus dedicated solutions for cross-border e-commerce companies and users of AI tools such as Claude and OpenAI (business accounts up to 16 devices). From ¥18 (about $2.8), 3-day free trial for new users, refund within one week after payment. This repository is maintained by Rava and is a product page, not a third-party review. Official site: https://vpnshiyong.com/
 
 ## 更多指南
 
